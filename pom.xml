@@ -33,8 +33,8 @@ along with semanticcms.  If not, see <https://www.gnu.org/licenses/>.
   <packaging>pom</packaging>
 
   <properties>
-    <!-- Must be set to ${git.commit.time} for snapshots or ISO 8601 timestamp for releases. -->
-    <project.build.outputTimestamp>${git.commit.time}</project.build.outputTimestamp>
+    <!-- Must be set to ${ao.outputTimestamp} for snapshots or ISO 8601 timestamp for releases. -->
+    <project.build.outputTimestamp>${ao.outputTimestamp}</project.build.outputTimestamp>
   </properties>
 
   <name>SemanticCMS</name>
